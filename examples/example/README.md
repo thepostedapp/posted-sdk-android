@@ -4,13 +4,13 @@ A minimal app that calls `Posted.reportInstall()` in `Application.onCreate()` an
 
 ## Setup
 
-1. Create an app and an API key at [app.postedapp.com/dashboard/settings](https://app.postedapp.com/dashboard/settings) under **Posted SDK** (see the main README's [Get your app ID and API key](../../README.md#get-your-app-id-and-api-key)).
+1. Get an app ID and API key from your campaign's **Set up conversion tracking** instructions in the Posted dashboard (see the main README's [Get your app ID and API key](../../README.md#get-your-app-id-and-api-key)).
 2. Copy `secrets.properties.example` to `secrets.properties` in this folder and fill in the two values:
 
    | Key              | Where to find it                                          |
    | ---------------- | --------------------------------------------------------- |
-   | `POSTED_API_KEY` | Dashboard → Settings → Posted SDK → API keys → Create key |
-   | `POSTED_APP_ID`  | Dashboard → Settings → Posted SDK → Apps → Add app        |
+   | `POSTED_API_KEY` | Campaign → Set up conversion tracking → Copy instructions |
+   | `POSTED_APP_ID`  | Campaign → Set up conversion tracking → Copy instructions |
 
 3. Open the repository root in Android Studio, select the `examples.example` run configuration, and run it on a device or emulator.
 
